@@ -6,7 +6,7 @@ import { GiTwirlyFlower } from "react-icons/gi";
 
 const AboutUs = () => {
     return (
-        <section className="bg-black text-white font-sans">
+        <section className="bg-black text-white ">
             <div className="w-11/12 mx-auto py-16 md:py-20 px-4 sm:px-6 lg:px-12">
 
                 {/* Heading */}
@@ -19,10 +19,10 @@ const AboutUs = () => {
                     </div>
 
                     <div className="flex flex-col md:flex-row md:justify-between md:items-center gap-6">
-                        <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold leading-tight md:w-1/2">
+                        <h2 className="text-3xl sm:text-4xl lg:text-6xl font-bold leading-tight md:w-1/2 lg:w-3/4 font-mono">
                             Your Experience Is Everything To Us
                         </h2>
-                        <p className="text-gray-400 text-base sm:text-lg leading-relaxed md:w-1/2">
+                        <p className="text-gray-400 text-base sm:text-lg lg:text-xl leading-relaxed md:w-1/2 lg:w-3/4">
                             This is what we do, executed with perfection. Our dedication and expertise ensure every detail is flawless, setting the standard in our pursuit of excellence.
                         </p>
                     </div>

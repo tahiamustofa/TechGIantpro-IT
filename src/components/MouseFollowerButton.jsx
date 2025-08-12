@@ -20,7 +20,7 @@ const MouseFollowerButton = () => {
       ref={btnRef}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      className="relative w-40 h-40 md:w-60 md:h-60 rounded-full  cursor-pointer flex flex-col items-center justify-center select-none  duration-300 overflow-hidden"
+      className="relative w-28 h-28  rounded-full  cursor-pointer flex flex-col items-center justify-center select-none  duration-300 overflow-hidden"
       style={{
         background:
           "",
@@ -29,14 +29,14 @@ const MouseFollowerButton = () => {
     >
       {/* Text */}
       <span
-        className="text-white uppercase font-semibold tracking-widest text-base md:text-lg z-20"
+        className="text-white text-center mx-auto uppercase tracking-widest text-base z-20 font-mono"
         style={{ letterSpacing: "0.25em" }}
       >
         Get A Quote
       </span>
 
       {/* Arrow */}
-      <div className="absolute bottom-8 z-20">
+      <div className="absolute bottom-2 z-20">
         <svg
           xmlns="http://www.w3.org/2000/svg"
           className="w-6 h-6 text-white"
@@ -55,7 +55,7 @@ const MouseFollowerButton = () => {
 
       {/* Mouse Follower Circle */}
       <span
-        className="absolute w-42 h-42 rounded-full border border-white/30 pointer-events-none"
+        className="absolute w-15 h-15 rounded-full border border-white/30 pointer-events-none"
         style={{
           transform: `translate(calc(${pos.x * 0.25}px), calc(${pos.y * 0.25}px))`,
           transition: "transform 0.15s ease-out",
@@ -64,7 +64,7 @@ const MouseFollowerButton = () => {
         }}
       />
            <span
-        className="absolute w-44 h-44 rounded-full border border-white/30 pointer-events-none"
+        className="absolute  w-14 h-14 rounded-full border border-white/30 pointer-events-none"
         style={{
           transform: `translate(calc(${pos.x * 0.25}px), calc(${pos.y * 0.25}px))`,
           transition: "transform 0.15s ease-out",

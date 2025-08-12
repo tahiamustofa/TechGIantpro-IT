@@ -8,7 +8,7 @@ import MouseFollowerButton from "./MouseFollowerButton";
 const Hero = () => {
     return (
         <section
-            className="relative min-h-screen flex items-center justify-center px-4 md:px-6 bg-black md:bg-cover md:bg-center md:bg-no-repeat"
+            className="relative font-mono min-h-screen flex items-center justify-center px-4 md:px-6 bg-black md:bg-cover md:bg-center md:bg-no-repeat"
             style={{
                 backgroundImage: window.innerWidth >= 768 ? `url(${bg})` : "none"
             }}
